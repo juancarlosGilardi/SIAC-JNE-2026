@@ -99,10 +99,8 @@ MariaDB está escuchando en `0.0.0.0:3306` sin UFW — si lo usas remoto, abre
 solo para IPs específicas.
 
 ### Anthropic API key
-Guardada en `/opt/siac-jne/.env`:
-```
-ANTHROPIC_API_KEY=sk-ant-***
-```
+Configura en el dashboard → **Configuración** → Campo "API Key de Anthropic"
+Obtén tu clave en https://console.anthropic.com
 
 ---
 
